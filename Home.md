@@ -188,4 +188,4 @@ Wir freuen uns über deine Beteiligung:
 
 # 📑 Lizenzinformationen
 
-Das Projekt ist unter der MIT Lizenz lizenziert. Details siehe [LICENSE](LICENSE).
+Das Projekt ist unter der MIT Lizenz lizenziert. Details siehe [LICENSE](https://github.com/bylickilabs/system-diagnose-tool/blob/main/LICENSE).
