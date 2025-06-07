@@ -5,21 +5,6 @@
 
 <br>
 
-## Inhaltsverzeichnis
-
-- [🔍 Einführung & Übersicht](Einführung-&-Übersicht)
-- [🚀 Installation](Installation)
-- [🛠️ Nutzung & Bedienung](Nutzung-&-Bedienung)
-- [🐳 Nutzung mit Docker](Docker-Nutzung)
-- [🔧 Konfiguration](Konfiguration)
-- [🧩 Erweiterte Funktionen](Erweiterte-Funktionen)
-- [🛡️ Sicherheitspraktiken](Sicherheitspraktiken)
-- [❓ Häufige Fragen (FAQ)](FAQ)
-- [🤝 Beitrag zum Projekt](Beitrag-zum-Projekt)
-- [📑 Lizenzinformationen](Lizenzinformationen)
-
-<br>
-
 ---
 
 <br>
