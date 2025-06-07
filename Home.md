@@ -118,6 +118,13 @@ Momentan sind Standard-Checks aktiviert. Für eigene Anpassungen:
 - Bearbeite `diagnose_tool.py`
 - Passe Checks, Prüfintervalle und Logging nach Bedarf an.
 
+<br>
+
+---
+
+<br>
+
+
 # 🧩 Erweiterte Funktionen
 
 Geplante und mögliche Erweiterungen umfassen:
