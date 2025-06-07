@@ -3,6 +3,8 @@
 > Willkommen im offiziellen Wiki des **System Diagnose Tools**. 
   - Hier findest du umfassende Dokumentationen, Anleitungen und Hilfestellungen zum Tool.
 
+<br>
+
 ## Inhaltsverzeichnis
 
 - [🔍 Einführung & Übersicht](Einführung-&-Übersicht)
