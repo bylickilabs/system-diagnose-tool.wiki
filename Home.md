@@ -35,6 +35,12 @@ Das **System Diagnose Tool** ist eine intuitive, CLI-basierte Diagnoseanwendung,
 
 Ideal für Systemadministratoren, Security-Analysten und Linux-Enthusiasten.
 
+<br>
+
+---
+
+<br>
+
 # 🚀 Installation
 
 Folge dieser einfachen Anleitung, um das System Diagnose Tool zu installieren:
@@ -61,7 +67,6 @@ sudo python diagnose_tool.py
 
 ### 🛠️ **Nutzung & Bedienung**
 
-```markdown
 # 🛠️ Nutzung & Bedienung
 
 Starte das Tool einfach über die Kommandozeile:
@@ -87,7 +92,6 @@ sudo python diagnose_tool.py
 # 🐳 Nutzung mit Docker
 
 > Nutze Docker für eine einfache, portable Umgebung:
-
 
 **Docker Image erstellen:**
 
